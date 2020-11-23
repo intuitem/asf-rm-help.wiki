@@ -19,8 +19,8 @@ ASF Risk Manager helps you organize your risk analysis across the objects descri
 ## Objects
 
 * User: local account to ASF Risk Manager to access the front or back office according to the attributed scope
-* Project : the scope of your analysis
-* Auditor : an attribute to the project indicating who is managing the risk analysis. An auditor can be assigned to multiple projects. The auditor is not linked to the user.
+* Project: the scope of your analysis
+* Auditor: an attribute to the project indicating who is managing the risk analysis. An auditor can be assigned to multiple projects. The auditor is not linked to the user.
 * Project group: help structure your projects for an easier access management
 * Project authorisation: affects the front module and is managed per user to give access to one or multiple project groups.
 * Risk: generic and global risk that you define. Risk are usually general and do not have a lifecycle.
@@ -28,3 +28,4 @@ ASF Risk Manager helps you organize your risk analysis across the objects descri
 * Solution (coming soon): not available yet, generic solution definition to reduce your risk instance.
 * Mitigation: a process or technical solution to reduce your risk instance. Each risk instance can have one or multiple mitigations. 
 * Derogation: simple object to track security exception. Currently not linked to other objects.
+
